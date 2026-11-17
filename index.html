@@ -619,6 +619,10 @@ const allQuotes = [
   ,["WUXI-20261030A","Off-the-Shelf ADME + MitoTox","Reactive Metabolites","Customer","WuXi","Reactive metabolite trapping in human liver microsomes for 50 compounds",50,12900,"Quote Signed","Customer",""]
   ,["MCE-2026102957761","Compound Sourcing","Custom compound library","Axiom Training","MCE","Custom library of 1,028 compounds, 10 mM x 200 uL, shipped to WuXi CN; shipping excluded",1028,28620,"Quote Generated","Internal R&D",""]
   ,["MCE-2026110444127-3","Compound Sourcing","Custom compound library","Axiom Training","MCE","Custom library: 1,482 solution items at 400 uL plus 200 solid items at 5 mg, shipped to WuXi CN; shipping excluded",1682,84645,"Quote Generated","Internal R&D",""]
+  ,["MCE-2026110640397-2","Compound Sourcing","Custom compound library","Axiom Training","MCE","TruVivo expansion library: 393 compounds in DMSO plus 44 solid items; shipping excluded",437,19459.8,"Quote Generated","Internal R&D",""]
+  ,["PTX-01006","Cell Assays","TruVivo boutique materials","Axiom Training","Partex","Boutique reagents and consumables for 16 2D + TruVivo full production runs for the 2K scale-up",null,178703.39,"Quote Generated","Internal R&D",""]
+  ,["PTX-01010","Cell Assays","2D PHH + TruVivo + Transcriptomics","Axiom Training","Partex","Ditto mini production program for 20 compounds plus one reference",21,70507.71,"Quote Generated","Internal R&D",""]
+  ,["WUXI-20261030","Off-the-Shelf ADME + MitoTox","Adduct MS2 spectra acquisition","Axiom Training","WuXi","Adduct screening MS2 spectra acquisition for 1,939 compounds",1939,95011,"Quote Signed","Internal R&D",""]
 ];
 
 const catLabels = ['Cell Assays','Off-the-Shelf ADME + MitoTox','Proteomics','Compound Sourcing','Instruments','Annotations','Transcriptomics'];
@@ -830,6 +834,12 @@ function drawInvCharts() {
 
 // Invoice detail table
 const invoices = [
+  ["172-2026-00957","PTX-00957","Partex","2026-10-30","Assay Services",567948.85,0,567948.85,"Corrected invoice for AbbVie fast-track 2D PHH, TruVivo, transcriptomics and proteomics, including shipping"],
+  ["INV-NB-953","26-00078.6","Nomic","2026-10-31","Assay Services",28800,0,28800,"Nomic Flex in vitro, 1,152 wells"],
+  ["INV-NB-974","26-00797.0","Nomic","2026-10-31","Assay Services",201600,0,201600,"Flexplex Custom Panel upfront payment; 10% Internal R&D / 90% Customer"],
+  ["M26103797","2026101248961","MCE","2026-10-28","Compound Sourcing",85815.9,0,85815.9,"Custom 500-item compound library in solid and DMSO formats, shipped to WuXi"],
+  ["M26110861","2026102849311-3","MCE","2026-11-13","Compound Sourcing",126745.5,0,126745.5,"Custom 1,496-item compound library shipped to Partex, including shipping"],
+  ["D29261112009C","AXIB-20261030","WuXi","2026-11-12","Assay Services",47505.5,0,47505.5,"Adduct screening MS2 spectra acquisition for 1,939 compounds - 50% upfront"],
   ["171-2026-00870","PTX-00870","Partex","2026-10-30","Assay Services",168990.83,0,168990.83,"Second 3 of 6 Alithea DRUG-seq runs: 51 x 384-well plates at 1M reads/sample, plus shipping"],
   ["173-2026-00797","PTX-00797","Partex","2026-10-30","Assay Services",38400,0,38400,"AbbVie antibody work: handling/treatment, TruVivo CP, and transcriptomics labor"],
   ["D29261030018C","AXIB-20260924","WuXi","2026-10-30","Assay Services",19750,0,19750,"AXIB-20260924 - 50% upfront"],
@@ -1054,7 +1064,7 @@ const pos = [
   ["PTX-CAPACITY-20260901","Partex",150000,150000,100],
   ["20709","Partex",509010,509010,100],
   ["25-00704","Nomic",844800,844800,100],
-  ["26-00078","Nomic",576000,384000,66.7],
+  ["26-00078","Nomic",576000,412800,71.7],
   ["US034-0029192-Q02","Eurofins",511557.36,414604.56,81.0],
   ["20694","Partex",117312.5,110737.5,94.4],
   ["20707","Partex",275000,275000,100],
@@ -1082,12 +1092,19 @@ const pos = [
   ["AXIB-20261026","WuXi",30870,15435,50],
   ["AXIB-20261026A","WuXi",51600,0,0],
   ["ONEPOT-AXIOM-13","OnePot",8930,0,0],
-  ["2026102849311-3","MCE",126670.5,0,0],
-  ["2026101248961","MCE",85815.9,0,0],
+  ["2026102849311-3","MCE",126670.5,126745.5,100.1],
+  ["2026101248961","MCE",85815.9,85815.9,100],
   ["AXIB-20260924","WuXi",39500,19750,50],
   ["AXIB-20261030A","WuXi",12900,6450,50],
   ["2026102957761","MCE",28620,0,0],
   ["2026110444127-3","MCE",84645,0,0],
+  ["2026110640397-2","MCE",19459.8,0,0],
+  ["PTX-01006","Partex",178703.39,0,0],
+  ["PTX-01010","Partex",70507.71,0,0],
+  ["AXIB-20261030","WuXi",95011,47505.5,50],
+  ["26-00797-INT","Nomic",26880,20160,75],
+  ["26-00797-CUST","Nomic",241920,181440,75],
+  ["PTX-00957","Partex",564914.18,567948.85,100.5],
   ["AXIB-20261004","WuXi",60062,30031,50],
   ["PTX-00906","Partex",35200,18573.77,52.8],
   ["20700","Partex",37940,37436,98.7],
