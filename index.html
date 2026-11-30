@@ -620,7 +620,14 @@ const allQuotes = [
   ,["MCE-2026102957761","Compound Sourcing","Custom compound library","Axiom Training","MCE","Custom library of 1,028 compounds, 10 mM x 200 uL, shipped to WuXi CN; shipping excluded",1028,28620,"Quote Generated","Internal R&D",""]
   ,["MCE-2026110444127-3","Compound Sourcing","Custom compound library","Axiom Training","MCE","Custom library: 1,482 solution items at 400 uL plus 200 solid items at 5 mg, shipped to WuXi CN; shipping excluded",1682,84645,"Quote Generated","Internal R&D",""]
   ,["MCE-2026110640397-2","Compound Sourcing","Custom compound library","Axiom Training","MCE","TruVivo expansion library: 393 compounds in DMSO plus 44 solid items; shipping excluded",437,19459.8,"Quote Generated","Internal R&D",""]
-  ,["PTX-01006","Cell Assays","TruVivo boutique materials","Axiom Training","Partex","Boutique reagents and consumables for 16 2D + TruVivo full production runs for the 2K scale-up",null,178703.39,"Quote Generated","Internal R&D",""]
+  ,["PTX-01006","Cell Assays","TruVivo boutique materials","Axiom Training","Partex","Boutique reagents and consumables for 16 2D + TruVivo full production runs for the 2K scale-up",null,267282.62,"Quote Generated","Internal R&D",""]
+  ,["PTX-01014-INT","Cell Assays","BioIVT boutique cells","Axiom Training","Partex","50% share of 100 reserved BioIVT vials",null,102145.65,"Quote Generated","Internal R&D",""]
+  ,["PTX-01014-CUST","Cell Assays","BioIVT boutique cells","Customer","Partex","50% share of 100 reserved BioIVT vials",null,102145.64,"Quote Generated","Customer",""]
+  ,["PTX-01019","Cell Assays","TruVivo donor test","Axiom Training","Partex","Assay Development Experiment 21, donor test",null,43200,"Quote Generated","Internal R&D",""]
+  ,["PTX-01021","Cell Assays","2D PHH + TruVivo + Transcriptomics","Axiom Training","Partex","Fast-track Ditto production, 58 compounds",58,138511.36,"Quote Generated","Internal R&D",""]
+  ,["MCE-2026112450567","Compound Sourcing","Reagents","Axiom Training","MCE","Reagent quote; $35 shipping excluded",null,10500,"Quote Generated","Internal R&D",""]
+  ,["WUXI-20261116","Off-the-Shelf ADME + MitoTox","MS2 and 1H NMR","Axiom Training","WuXi","MS2 and 1H NMR analysis for 600 compounds",600,47400,"Quote Generated","Internal R&D",""]
+  ,["WUXI-20261008","Compound Sourcing","Custom synthesis","Axiom Training","WuXi","20 targets; 20-day option supported by invoice",20,13800,"Quote Generated","Internal R&D",""]
   ,["PTX-01010","Cell Assays","2D PHH + TruVivo + Transcriptomics","Axiom Training","Partex","Ditto mini production program for 20 compounds plus one reference",21,70507.71,"Quote Generated","Internal R&D",""]
   ,["WUXI-20261030","Off-the-Shelf ADME + MitoTox","Adduct MS2 spectra acquisition","Axiom Training","WuXi","Adduct screening MS2 spectra acquisition for 1,939 compounds",1939,95011,"Quote Signed","Internal R&D",""]
 ];
@@ -834,6 +841,14 @@ function drawInvCharts() {
 
 // Invoice detail table
 const invoices = [
+  ["D29261117006C","AXIB-20261026","WuXi","2026-11-17","Assay Services",15435,0,15435,"50% balance"],
+  ["D29261117012C","AXIB-20260924","WuXi","2026-11-17","Assay Services",19750,0,19750,"50% balance"],
+  ["D29261124003C","AXIB-20260724","WuXi","2026-11-24","Assay Services",7572,0,7572,"$5,556 base balance and $2,016 change order 2"],
+  ["V29261130053C","AXIB-20261012","WuXi","2026-11-30","Assay Services",1000,0,1000,"IncuCyte image generation"],
+  ["D29261130011C","AXIB-20261116","WuXi","2026-11-30","Assay Services",23700,0,23700,"50% upfront for MS2 and NMR analysis"],
+  ["C29261120023C","AXIB-20261008","WuXi","2026-11-20","Compound Sourcing",14410,0,14410,"20-target synthesis, $13,800 plus $610 shipping"],
+  ["ONEPOT-INV-2026-067","","OnePot","2026-11-26","Compound Sourcing",9458,0,9458,"14 compounds plus shipping; no linked quote per user"],
+  ["ONEPOT-INV-2026-068","","OnePot","2026-11-27","Compound Sourcing",4310,0,4310,"Six compounds plus shipping; no linked quote per user"],
   ["172-2026-00957","PTX-00957","Partex","2026-10-30","Assay Services",567948.85,0,567948.85,"Corrected invoice for AbbVie fast-track 2D PHH, TruVivo, transcriptomics and proteomics, including shipping"],
   ["INV-NB-953","26-00078.6","Nomic","2026-10-31","Assay Services",28800,0,28800,"Nomic Flex in vitro, 1,152 wells"],
   ["INV-NB-974","26-00797.0","Nomic","2026-10-31","Assay Services",201600,0,201600,"Flexplex Custom Panel upfront payment; 10% Internal R&D / 90% Customer"],
@@ -1057,6 +1072,13 @@ invBody.innerHTML += `<tr class="total">
 
 // PO progress table
 const pos = [
+  ["PTX-01014-INT","Partex",102145.65,0,0],
+  ["PTX-01014-CUST","Partex",102145.64,0,0],
+  ["PTX-01019","Partex",43200,0,0],
+  ["PTX-01021","Partex",138511.36,0,0],
+  ["2026112450567","MCE",10500,0,0],
+  ["AXIB-20261116","WuXi",47400,23700,50],
+  ["AXIB-20261008","WuXi",13800,14410,104.4],
   ["20693","Partex",1184932.5,1268235.5700000001,107],
   ["US034-0028902-Q02","Eurofins",1306550,1242651,95.1],
   ["20695","Partex",556787.5,855304.27,153.6],
@@ -1087,19 +1109,19 @@ const pos = [
   ["PTX-00992","Partex",616398.3,0,0],
   ["AXIB-20261021","WuXi",4267.2,4267.2,100],
   ["AXIB-20260717-CO1","WuXi",105088,0,0],
-  ["AXIB-20260724-CO2","WuXi",2016,0,0],
-  ["AXIB-20261012","WuXi",1000,0,0],
-  ["AXIB-20261026","WuXi",30870,15435,50],
+  ["AXIB-20260724-CO2","WuXi",2016,2016,100],
+  ["AXIB-20261012","WuXi",1000,1000,100],
+  ["AXIB-20261026","WuXi",30870,30870,100],
   ["AXIB-20261026A","WuXi",51600,0,0],
   ["ONEPOT-AXIOM-13","OnePot",8930,0,0],
   ["2026102849311-3","MCE",126670.5,126745.5,100.1],
   ["2026101248961","MCE",85815.9,85815.9,100],
-  ["AXIB-20260924","WuXi",39500,19750,50],
+  ["AXIB-20260924","WuXi",39500,39500,100],
   ["AXIB-20261030A","WuXi",12900,6450,50],
   ["2026102957761","MCE",28620,0,0],
   ["2026110444127-3","MCE",84645,0,0],
   ["2026110640397-2","MCE",19459.8,0,0],
-  ["PTX-01006","Partex",178703.39,0,0],
+  ["PTX-01006","Partex",267282.62,0,0],
   ["PTX-01010","Partex",70507.71,0,0],
   ["AXIB-20261030","WuXi",95011,47505.5,50],
   ["26-00797-INT","Nomic",26880,20160,75],
@@ -1170,7 +1192,7 @@ const pos = [
   ["MCE-LARGE-WUXI-PART-2","MCE",15975,15975,100],
   ["US034-0030838-Q01","Eurofins",15000,15000,100],
   ["AXIB-20260703B","WuXi",14700,14700,100],
-  ["AXIB-20260724","WuXi",19512,9756,50],
+  ["AXIB-20260724","WuXi",19512,15312,78.5],
   ["AXIB-20260717A","WuXi",15040,7520,50],
   ["AXIB-20260901","WuXi",9800,9800,100],
   ["2026072408672-2","MCE",10420,10420,100],
