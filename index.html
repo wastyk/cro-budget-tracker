@@ -431,6 +431,7 @@ function showDetail(v) {
 
 // Quotes data for drill-down [quote_id, category, assay, compound_set, vendor, description, num_compounds, total_cost, status, allocation, est_invoice_date]
 const allQuotes = [
+  ["PTX-01020","Cell Assays","TruVivo Cell Painting + Transcriptomics","Axiom Training","Partex","Internal 2K scale-up: 1,929 compounds; standard pricing, optional storage excluded",1929,1223911.94,"Quote Generated","Internal R&D",""],
   ["EX-001","Annotations","Clinical data","Axiom Training","Excelra",null,null,86400,"In process","Internal R&D","April 2026"],
   ["EX-002","Annotations","ADME processing (100 hours)","Axiom Training","Excelra",null,null,6250,"No Quote","Internal R&D","April 2026"],
   ["IMERIT-001","Annotations","Image Annotations Pilot","Axiom Training","iMerit","Image annotations",null,1200,"Quote Signed","Internal R&D","April 2026"],
@@ -849,6 +850,15 @@ const invoices = [
   ["C29261120023C","AXIB-20261008","WuXi","2026-11-20","Compound Sourcing",14410,0,14410,"20-target synthesis, $13,800 plus $610 shipping"],
   ["ONEPOT-INV-2026-067","","OnePot","2026-11-26","Compound Sourcing",9458,0,9458,"14 compounds plus shipping; no linked quote per user"],
   ["ONEPOT-INV-2026-068","","OnePot","2026-11-27","Compound Sourcing",4310,0,4310,"Six compounds plus shipping; no linked quote per user"],
+  ["180-2026-00981","PTX-00981","Partex","2026-11-30","Assay Services",216452.7,0,216452.7,"AbbVie assay services and shipping (Customer)"],
+  ["181-2026-00989","PTX-00989","Partex","2026-11-30","Assay Services",187717.86,0,187717.86,"Fast-track 20M transcriptomics and assay services; 14/26 Customer, 12/26 Internal R&D (Mixed)"],
+  ["182-2026-00991","PTX-00991","Partex","2026-11-30","Assay Services",6645.15,0,6645.15,"Project services and shipping (Internal R&D)"],
+  ["183-2026-00992","PTX-00992","Partex","2026-11-30","Materials",621719.14,0,621719.14,"Project materials and related charges (Internal R&D)"],
+  ["184-2026-01006","PTX-01006","Partex","2026-11-30","Materials",267282.62,0,267282.62,"Boutique materials plus 10% handling (Internal R&D)"],
+  ["185-2026-01010","PTX-01010","Partex","2026-11-30","Assay Services",27200,0,27200,"TruVivo assay labor (Internal R&D)"],
+  ["186-2026-01014","PTX-01014","Partex","2026-11-30","Materials",201787.45,0,201787.45,"Liverpool hepatocytes, shipping and packaging; 50% Customer, 50% Internal R&D (Mixed)"],
+  ["M26111576","2026102957761","MCE","2026-11-12","Compound Sourcing",28620,0,28620,"1,028-item compound library (Internal R&D)"],
+  ["M26117421","2026110640397-2","MCE","2026-12-01","Compound Sourcing",17824.8,0,17824.8,"393 compounds plus 43 items and $75 shipping (Internal R&D)"],
   ["172-2026-00957","PTX-00957","Partex","2026-10-30","Assay Services",567948.85,0,567948.85,"Corrected invoice for AbbVie fast-track 2D PHH, TruVivo, transcriptomics and proteomics, including shipping"],
   ["INV-NB-953","26-00078.6","Nomic","2026-10-31","Assay Services",28800,0,28800,"Nomic Flex in vitro, 1,152 wells"],
   ["INV-NB-974","26-00797.0","Nomic","2026-10-31","Assay Services",201600,0,201600,"Flexplex Custom Panel upfront payment; 10% Internal R&D / 90% Customer"],
@@ -1072,6 +1082,7 @@ invBody.innerHTML += `<tr class="total">
 
 // PO progress table
 const pos = [
+  ["PTX-01020","Partex",1223911.94,0,0],
   ["PTX-01014-INT","Partex",102145.65,0,0],
   ["PTX-01014-CUST","Partex",102145.64,0,0],
   ["PTX-01019","Partex",43200,0,0],
